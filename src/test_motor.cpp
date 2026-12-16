@@ -1,13 +1,8 @@
 #include <Arduino.h>
+#include "config.h"
 #include "test_motor.h"
 
-const int enPin    = 4;   
-const int stepR    = 17;  
-const int dirR     = 16;
-const int stepL    = 19;  
-const int dirL     = 18;
-
-const int stepsPerRev = 1600;
+// Pins und stepsPerRev kommen aus config.h
 const int stepDelayUs = 600;
 
 void setupMotorTest() {

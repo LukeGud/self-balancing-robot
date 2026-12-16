@@ -1,12 +1,11 @@
 #include <Arduino.h>
 #include <Wire.h>
+#include "config.h"
 #include "test_mpu.h"
-
-const int MPU_ADDR = 0x68;
 
 void setupMpuTest() {
   Serial.begin(115200);
-  Wire.begin(21, 22);
+  Wire.begin(SDA_PIN, SCL_PIN);
 
   Wire.beginTransmission(MPU_ADDR);
   Wire.write(0x6B);
